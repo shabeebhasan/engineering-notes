@@ -5,6 +5,7 @@ The full write-ups live on [shabeeb.baydot.net](https://shabeeb.baydot.net/blog/
 
 | Problem | Search it answers | Write-up |
 |---|---|---|
+| [How to Tell If an RL Agent's Training Reward Is Real or a Bug](rl-training-reward-real-or-bug/) | `rl training reward looks good but policy is broken` | [article](https://shabeeb.baydot.net/blog/rl-training-reward-real-or-bug/) |
 | [How to Handle Concurrent Requests in a Stable Diffusion API](stable-diffusion-api-concurrent-requests/) | `how to handle concurrent requests in a Stable Diffusion API` | [article](https://shabeeb.baydot.net/blog/stable-diffusion-api-concurrent-requests/) |
 
 Run any note:
